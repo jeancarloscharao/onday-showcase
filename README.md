@@ -4,7 +4,7 @@ O Onday é uma plataforma SaaS de **anúncio e reserva de imóveis** (temporada,
 
 👉 imóveis espalhados em WhatsApp e planilhas, falta de disponibilidade confiável e pagamento desorganizado entre hóspede e proprietário.
 
-[🎥 Assista à demonstração](./assets/onday_demo.mp4)
+[![🎥 Assista à demonstração](https://img.youtube.com/vi/W6mzbgk_m6k/maxresdefault.jpg)](https://www.youtube.com/watch?v=W6mzbgk_m6k)
 
 A proposta é simples: **conectar vitrine pública, área do cliente, painel do proprietário e administração** em um único fluxo — com calendário, confirmação, pagamento e repasse financeiro.
 
