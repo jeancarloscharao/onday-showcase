@@ -132,10 +132,10 @@ O Onday organiza esse cenário com busca filtrada, calendário de disponibilidad
 
 ## 🔗 Acesso
 
-Ambiente local (via Sail / setup do projeto):
+👉 Disponível para testes: https://onday.jeancarlos.com.br/
 
-| Área | URL típica |
-|------|------------|
+| Área | Caminho |
+|------|---------|
 | Site público | `/` |
 | Cliente | `/minha-conta`, `/minhas-reservas` |
 | Proprietário | `/owner` |
